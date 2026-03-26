@@ -152,7 +152,7 @@ static int read_immediate_subdirs(const char *root_dir, char ***subdirs_out, siz
         }
 
         if (stat(full_path, &st) == -1) {
-            fprintf(stderr, "Warning: lstat failed for '%s': %s\n", full_path, strerror(errno));
+            fprintf(stderr, "Warning: stat failed for '%s': %s\n", full_path, strerror(errno));
             continue;
         }
 

@@ -1,0 +1,11 @@
+# Compiled object files
+*.o
+
+# Generic binary outputs
+*.out
+a.out
+
+# Assignment compiled executables
+hw1/main
+hw2/main
+hw2/regexTestTextFile

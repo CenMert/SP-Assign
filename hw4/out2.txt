@@ -1,0 +1,22 @@
+KEYWORD_LIST: error,fail,timeout,kill
+
+FILES: 1
+TOTAL_WEIGHTED_SCORE: 1357.0
+HIGH_PRIORITY_SCORE: 768.0
+# Levels sorted by total_weighted_score DESC
+LEVEL     ENTRIES  WEIGHTED_SCORE    error     fail  timeout     kill
+ERROR         184          1192.0    492.0    280.0    204.0    216.0
+WARN          133            93.0     33.0      0.0     60.0      0.0
+DEBUG         103            64.0     21.0      0.0     32.0     11.0
+INFO          133             8.0      4.0      2.0      0.0      2.0
+# Top-3 sources per level
+ERROR     kernel:53  nginx:41  auth:30
+WARN      nginx:31  disk:21  kernel:21
+DEBUG     nginx:20  auth:19  disk:19
+INFO      auth:31  nginx:31  disk:21
+
+# Per-thread contributions (weighted score)
+ERROR     thread_0:244.0  thread_1:224.0  thread_2:224.0  thread_3:172.0  thread_4:168.0  thread_5:160.0
+WARN      thread_0:21.0  thread_1:21.0  thread_2:21.0  thread_3:15.0  thread_4:9.0  thread_5:6.0
+DEBUG     thread_0:16.0  thread_1:15.0  thread_2:12.0  thread_3:12.0  thread_4:6.0  thread_5:3.0
+INFO      thread_0:4.0  thread_1:4.0  thread_2:0.0  thread_3:0.0  thread_4:0.0  thread_5:0.0

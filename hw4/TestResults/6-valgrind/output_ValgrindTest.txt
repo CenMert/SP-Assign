@@ -1,0 +1,667 @@
+[PID:39131] Parent started. Files: 1, Keywords: error
+[PID:39131] Shared memory initialized (A:16 B:16x4 D:8).
+[PID:39131] Forking Reader 0 -> test_logs/large_sample.log
+[PID:39131] Forking Dispatcher
+[PID:39164] Dispatcher started.
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to DEBUG buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to ERROR buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: kernel)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to WARN buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: YES (source: nginx)
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164] Routed entry to INFO buffer. High-priority: NO
+[PID:39164][PID:39131] Parent started. Files: 1, Keywords: error
+[PID:39131] Shared memory initialized (A:16 B:16x4 D:8).
+[PID:39131] Forking Reader 0 -> test_logs/large_sample.log
+[PID:39163] Reader 0 started. File: test_logs/large_sample.log, Threads: 2
+[PID:39163][TID:39175] Reader thread 1: range [20441, 40833) bytes
+[PID:39163][TID:39173] Reader thread 0: range [0, 20416) bytes
+[PID:39163][TID:39175] Reader thread 1: finished, lines_read=277, malformed=1
+[PID:39163][TID:39173] Reader thread 0: finished, lines_read=276, malformed=4
+[PID:39163] Parser thread: dispatched E:184 W:133 I:133 D:103 -> Region A
+[PID:39163] Reader 0 exiting.
+ Routed entry to INFO buffer. High-priority: NO
+[PID:39164] All EOF markers forwarded to Region B. Exiting.
+[PID:39131] Parent started. Files: 1, Keywords: error
+[PID:39131] Shared memory initialized (A:16 B:16x4 D:8).
+[PID:39131] Forking Reader 0 -> test_logs/large_sample.log
+[PID:39131] Forking Dispatcher
+[PID:39131] Forking Analyzer ERROR (index 0)
+[PID:39131] Forking Analyzer WARN (index 1)
+[PID:39131] Forking Analyzer INFO (index 2)
+[PID:39167] Analyzer INFO started. Workers: 2
+[PID:39167][TID:39177] Worker 1 started.
+[PID:39167][TID:39174] Worker 0 started.
+[PID:39167][TID:39174] Worker 0 done. Entries: 60, Weighted score: 0.0
+[PID:39167][TID:39177] Worker 1 done. Entries: 73, Weighted score: 4.0
+[PID:39167][TID:39174] ** Reporting thread (lowest TID). Level: INFO **
+[PID:39167][TID:39174] Total entries: 133 | Total weighted score: 4.0
+[PID:39167] Analyzer INFO exiting.
+[PID:39131] Parent started. Files: 1, Keywords: error
+[PID:39131] Shared memory initialized (A:16 B:16x4 D:8).
+[PID:39131] Forking Reader 0 -> test_logs/large_sample.log
+[PID:39131] Forking Dispatcher
+[PID:39131] Forking Analyzer ERROR (index 0)
+[PID:39131] Forking Analyzer WARN (index 1)
+[PID:39131] Forking Analyzer INFO (index 2)
+[PID:39131] Forking Analyzer DEBUG (index 3)
+[PID:39168] Analyzer DEBUG started. Workers: 2
+[PID:39168][TID:39179] Worker 1 started.
+[PID:39168][TID:39176] Worker 0 started.
+[PID:39168][TID:39179] Worker 1 done. Entries: 56, Weighted score: 11.0
+[PID:39168][TID:39176] Worker 0 done. Entries: 47, Weighted score: 10.0
+[PID:39168][TID:39176] ** Reporting thread (lowest TID). Level: DEBUG **
+[PID:39168][TID:39176] Total entries: 103 | Total weighted score: 21.0
+[PID:39168] Analyzer DEBUG exiting.
+[PID:39131] Parent started. Files: 1, Keywords: error
+[PID:39131] Shared memory initialized (A:16 B:16x4 D:8).
+[PID:39131] Forking Reader 0 -> test_logs/large_sample.log
+[PID:39131] Forking Dispatcher
+[PID:39131] Forking Analyzer ERROR (index 0)
+[PID:39165] Analyzer ERROR started. Workers: 2
+[PID:39165][TID:39181] Worker 1 started.
+[PID:39165][TID:39178] Worker 0 started.
+[PID:39165][TID:39178] Worker 0 done. Entries: 75, Weighted score: 200.0
+[PID:39165][TID:39181] Worker 1 done. Entries: 109, Weighted score: 292.0
+[PID:39165][TID:39178] ** Reporting thread (lowest TID). Level: ERROR **
+[PID:39165][TID:39178] Total entries: 184 | Total weighted score: 492.0
+[PID:39165] Analyzer ERROR exiting.
+[PID:39131] Parent started. Files: 1, Keywords: error
+[PID:39131] Shared memory initialized (A:16 B:16x4 D:8).
+[PID:39131] Forking Reader 0 -> test_logs/large_sample.log
+[PID:39131] Forking Dispatcher
+[PID:39131] Forking Analyzer ERROR (index 0)
+[PID:39131] Forking Analyzer WARN (index 1)
+[PID:39166] Analyzer WARN started. Workers: 2
+[PID:39166][TID:39172] Worker 0 started.
+[PID:39166][TID:39182] Worker 1 started.
+[PID:39166][TID:39182] Worker 1 done. Entries: 66, Weighted score: 9.0
+[PID:39166][TID:39172] Worker 0 done. Entries: 67, Weighted score: 24.0
+[PID:39166][TID:39172] ** Reporting thread (lowest TID). Level: WARN **
+[PID:39166][TID:39172] Total entries: 133 | Total weighted score: 33.0
+[PID:39166] Analyzer WARN exiting.
+[PID:39131] Parent started. Files: 1, Keywords: error
+[PID:39131] Shared memory initialized (A:16 B:16x4 D:8).
+[PID:39131] Forking Reader 0 -> test_logs/large_sample.log
+[PID:39131] Forking Dispatcher
+[PID:39131] Forking Analyzer ERROR (index 0)
+[PID:39131] Forking Analyzer WARN (index 1)
+[PID:39131] Forking Analyzer INFO (index 2)
+[PID:39131] Forking Analyzer DEBUG (index 3)
+[PID:39131] Forking Aggregator
+[PID:39169] Aggregator started. Waiting for 4 levels...
+[PID:39169] ERROR result received.
+[PID:39169] WARN result received.
+[PID:39169] INFO result received.
+[PID:39169] DEBUG result received.
+[PID:39169] All results received. Writing output files...
+[PID:39169] Output files written: out.txt, out.bin
+[PID:39169] Aggregator exiting.
+[PID:39131] Parent started. Files: 1, Keywords: error
+[PID:39131] Shared memory initialized (A:16 B:16x4 D:8).
+[PID:39131] Forking Reader 0 -> test_logs/large_sample.log
+[PID:39131] Forking Dispatcher
+[PID:39131] Forking Analyzer ERROR (index 0)
+[PID:39131] Forking Analyzer WARN (index 1)
+[PID:39131] Forking Analyzer INFO (index 2)
+[PID:39131] Forking Analyzer DEBUG (index 3)
+[PID:39131] Forking Aggregator
+[PID:39131] Watchdog thread started.
+==================================================
+SYSTEM SUMMARY
+Keywords           : error
+Log files          : 1
+Total entries      : 553
+Total weighted     : 550.0
+High-priority      : (see output file) (source filter: filter.txt)
+ERROR    : 184 entries, score: 492.0
+WARN     : 133 entries, score: 33.0
+INFO     : 133 entries, score: 4.0
+DEBUG    : 103 entries, score: 21.0
+==================================================
+Program terminated successfully.

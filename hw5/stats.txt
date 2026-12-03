@@ -1,0 +1,17 @@
+SHIFT_SUMMARY
+Total orders : 20
+Completed    : 20
+Cancelled    : 0
+Total time   : 19500ms
+Avg per order: 975ms
+COURIER_STATS
+Courier-1 completed=2 total_time=1500ms
+Courier-2 completed=2 total_time=1500ms
+Courier-3 completed=3 total_time=2500ms
+Courier-4 completed=3 total_time=2500ms
+Courier-5 completed=2 total_time=2000ms
+Courier-6 completed=2 total_time=2000ms
+Courier-7 completed=1 total_time=1500ms
+Courier-8 completed=2 total_time=2500ms
+Courier-9 completed=1 total_time=1500ms
+Courier-10 completed=2 total_time=2000ms

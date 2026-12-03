@@ -1,7 +1,7 @@
 #ifndef REGEX_PLUS_H
 #define REGEX_PLUS_H
 
-// returns 1 if filename matches pattern, 0 otherwise
+// returns 1 if filename matches pattern, 0 other
 int match_regex(const char *pattern, const char *filename);
 
 #endif

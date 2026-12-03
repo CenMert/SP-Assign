@@ -1,0 +1,22 @@
+KEYWORD_LIST: error,fail
+
+FILES: 1
+TOTAL_WEIGHTED_SCORE: 832.0
+HIGH_PRIORITY_SCORE: 416.0
+# Levels sorted by total_weighted_score DESC
+LEVEL     ENTRIES  WEIGHTED_SCORE    error     fail
+ERROR         184           772.0    492.0    280.0
+WARN          133            33.0     33.0      0.0
+DEBUG         103            21.0     21.0      0.0
+INFO          133             6.0      4.0      2.0
+# Top-3 sources per level
+ERROR     kernel:53  nginx:41  auth:30
+WARN      nginx:31  disk:21  kernel:21
+DEBUG     nginx:20  auth:19  disk:19
+INFO      auth:31  nginx:31  disk:21
+
+# Per-thread contributions (weighted score)
+ERROR     thread_0:212.0  thread_1:208.0  thread_2:180.0  thread_3:172.0
+WARN      thread_0:12.0  thread_1:9.0  thread_2:9.0  thread_3:3.0
+DEBUG     thread_0:7.0  thread_1:7.0  thread_2:5.0  thread_3:2.0
+INFO      thread_0:4.0  thread_1:2.0  thread_2:0.0  thread_3:0.0

@@ -1,0 +1,6 @@
+1001 apple 0
+1002 kernel 3
+1003 thread 7
+1004 process 2
+1005 memory 5
+1006 signal 1

@@ -1,0 +1,3 @@
+I have coded a very simple python script that creats a random quic, but nonesense words for bigger input. You can use it to create random words.
+
+I have tested my program with that too.

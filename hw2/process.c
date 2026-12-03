@@ -25,7 +25,7 @@ typedef struct {
 } StringList;
 
 static char *duplicate_string(const char *src) {
-    size_t len = strlen(src) + 1U;
+    size_t len = strlen(src) + 1;
     char *dst = malloc(len);
     if (dst != NULL) {
         memcpy(dst, src, len);
@@ -44,18 +44,25 @@ static void free_string_list(StringList *list) {
 
     free(list->items);
     list->items = NULL;
-    list->count = 0U;
-    list->capacity = 0U;
+    list->count = 0;
+    list->capacity = 0;
 }
 
-static int append_string(StringList *list, const char *value) {
+static int push_string(StringList *list, const char *value, int unique) {
+    if (unique) {
+        for (size_t i = 0; i < list->count; ++i) {
+            if (strcmp(list->items[i], value) == 0) {
+                return 0;
+            }
+        }
+    }
+
     if (list->count == list->capacity) {
-        size_t new_capacity = (list->capacity == 0U) ? 8U : (list->capacity * 2U);
+        size_t new_capacity = (list->capacity == 0) ? 8 : (list->capacity * 2);
         char **tmp = realloc(list->items, new_capacity * sizeof(char *));
         if (tmp == NULL) {
             return -1;
         }
-
         list->items = tmp;
         list->capacity = new_capacity;
     }
@@ -69,141 +76,39 @@ static int append_string(StringList *list, const char *value) {
     return 0;
 }
 
-static int list_contains(const StringList *list, const char *value) {
-    for (size_t i = 0; i < list->count; ++i) {
-        if (strcmp(list->items[i], value) == 0) {
-            return 1;
-        }
-    }
-    return 0;
-}
-
-static int append_unique_string(StringList *list, const char *value) {
-    if (list_contains(list, value)) {
-        return 0;
-    }
-    return append_string(list, value);
-}
-
 static int cmp_string_ptrs(const void *a, const void *b) {
     const char *sa = *(const char * const *)a;
     const char *sb = *(const char * const *)b;
     return strcmp(sa, sb);
 }
 
-static void free_subdirs(char **subdirs, size_t count) {
-    if (subdirs == NULL) {
-        return;
-    }
-
-    for (size_t i = 0; i < count; ++i) {
-        free(subdirs[i]);
-    }
-
-    free(subdirs);
-}
-
-static int append_subdir(char ***subdirs, size_t *count, size_t *capacity, const char *path) {
-    if (*count == *capacity) {
-        size_t new_capacity = (*capacity == 0U) ? 8U : (*capacity * 2U);
-        char **tmp = realloc(*subdirs, new_capacity * sizeof(char *));
-        if (tmp == NULL) {
-            return -1;
-        }
-
-        *subdirs = tmp;
-        *capacity = new_capacity;
-    }
-
-    (*subdirs)[*count] = duplicate_string(path);
-    if ((*subdirs)[*count] == NULL) {
-        return -1;
-    }
-
-    (*count)++;
-    return 0;
-}
-
-static int read_immediate_subdirs(const char *root_dir, char ***subdirs_out, size_t *subdir_count_out) {
-    DIR *dir = NULL;
-    struct dirent *entry;
-    struct stat st;
-    char full_path[PATH_MAX];
-
-    char **subdirs = NULL;
-    size_t subdir_count = 0U;
-    size_t capacity = 0U;
-
-    dir = opendir(root_dir);
-    if (dir == NULL) {
-        fprintf(stderr, "Error: cannot open root directory '%s': %s\n", root_dir, strerror(errno));
-        return -1;
-    }
-
-    while ((entry = readdir(dir)) != NULL) {
-        if (strcmp(entry->d_name, ".") == 0 || strcmp(entry->d_name, "..") == 0) {
-            continue;
-        }
-
-        int written = snprintf(full_path, sizeof(full_path), "%s/%s", root_dir, entry->d_name);
-        if (written < 0 || (size_t)written >= sizeof(full_path)) {
-            fprintf(stderr, "Warning: path too long, skipping '%s/%s'\n", root_dir, entry->d_name);
-            continue;
-        }
-
-        if (stat(full_path, &st) == -1) {
-            fprintf(stderr, "Warning: stat failed for '%s': %s\n", full_path, strerror(errno));
-            continue;
-        }
-
-        if (!S_ISDIR(st.st_mode)) {
-            continue;
-        }
-
-        if (append_subdir(&subdirs, &subdir_count, &capacity, full_path) != 0) {
-            fprintf(stderr, "Error: memory allocation failed while reading subdirectories.\n");
-            closedir(dir);
-            free_subdirs(subdirs, subdir_count);
-            return -1;
-        }
-    }
-
-    if (closedir(dir) == -1) {
-        fprintf(stderr, "Warning: failed to close directory '%s': %s\n", root_dir, strerror(errno));
-    }
-
-    *subdirs_out = subdirs;
-    *subdir_count_out = subdir_count;
-    return 0;
-}
-
-static void make_worker_tmp_path(pid_t pid, char *out, size_t out_size) {
-    snprintf(out, out_size, "/tmp/procSearch_worker_%d.txt", (int)pid);
-}
-
-static int path_depth_from_root(const char *root_dir, const char *full_path) {
-    const char *rel = full_path;
-    size_t root_len = strlen(root_dir);
-
-    if (strncmp(full_path, root_dir, root_len) == 0) {
-        rel = full_path + root_len;
-        if (*rel == '/') {
-            rel++;
-        }
-    }
-
-    if (*rel == '\0') {
+static int contains_string(const StringList *list, const char *value) {
+    if (list == NULL || value == NULL) {
         return 0;
     }
 
-    int depth = 1;
-    for (const char *p = rel; *p != '\0'; ++p) {
-        if (*p == '/') {
-            depth++;
+    for (size_t i = 0; i < list->count; ++i) {
+        if (strcmp(list->items[i], value) == 0) {
+            return 1;
         }
     }
 
-    return depth;
+    return 0;
+}
+
+static void terminate_children(const pid_t *child_pids, int child_count) {
+    if (child_pids == NULL || child_count <= 0) {
+        return;
+    }
+
+    for (int i = 0; i < child_count; ++i) {
+        if (child_pids[i] > 0) {
+            if (kill(child_pids[i], SIGTERM) == -1 && errno != ESRCH) {
+                fprintf(stderr, "Warning: failed to terminate child PID %d: %s\n",
+                        (int)child_pids[i], strerror(errno));
+            }
+        }
+    }
 }
 
 static const char *path_basename_ptr(const char *path) {
@@ -211,110 +116,74 @@ static const char *path_basename_ptr(const char *path) {
     return (slash == NULL) ? path : (slash + 1);
 }
 
-static int collect_parent_dirs(const char *root_dir, const char *file_path, StringList *dirs) {
-    char work[PATH_MAX];
-    size_t root_len = strlen(root_dir);
-
-    if (strlen(file_path) >= sizeof(work)) {
-        return 0;
+static int print_matched_tree_recursive(const char *current_dir,
+                                        const char *root_dir,
+                                        const StringList *matched_dirs,
+                                        const StringList *matched_files,
+                                        int depth)
+{
+    DIR *dir = opendir(current_dir);
+    if (dir == NULL) {
+        fprintf(stderr, "Warning: cannot open directory '%s' while printing tree: %s\n",
+                current_dir, strerror(errno));
+        return -1;
     }
 
-    strcpy(work, file_path);
+    StringList entries = {0};
+    struct dirent *entry;
 
-    char *last_slash = strrchr(work, '/');
-    if (last_slash == NULL) {
-        return 0;
-    }
-
-    *last_slash = '\0';
-    while (strlen(work) >= root_len && strncmp(work, root_dir, root_len) == 0) {
-        if (append_unique_string(dirs, work) != 0) {
-            return -1;
-        }
-
-        char *prev = strrchr(work, '/');
-        if (prev == NULL) {
-            break;
-        }
-
-        if ((size_t)(prev - work) < root_len) {
-            break;
-        }
-
-        *prev = '\0';
-    }
-
-    return 0;
-}
-
-static int collect_worker_results(const pid_t *child_pids,
-                                  int worker_count,
-                                  const char *root_dir,
-                                  StringList *matched_files,
-                                  StringList *matched_dirs) {
-    char tmp_path[PATH_MAX];
-
-    for (int i = 0; i < worker_count; ++i) {
-        make_worker_tmp_path(child_pids[i], tmp_path, sizeof(tmp_path));
-
-        FILE *fp = fopen(tmp_path, "r");
-        if (fp == NULL) {
+    while ((entry = readdir(dir)) != NULL) {
+        if (strcmp(entry->d_name, ".") == 0 || strcmp(entry->d_name, "..") == 0) {
             continue;
         }
 
-        char line[PATH_MAX];
-        while (fgets(line, sizeof(line), fp) != NULL) {
-            size_t len = strlen(line);
-            while (len > 0U && (line[len - 1] == '\n' || line[len - 1] == '\r')) {
-                line[len - 1] = '\0';
-                len--;
-            }
+        if (push_string(&entries, entry->d_name, 0) != 0) {
+            fprintf(stderr, "Warning: memory allocation failed while printing tree.\n");
+            free_string_list(&entries);
+            closedir(dir);
+            return -1;
+        }
+    }
 
-            if (line[0] == '\0') {
-                continue;
-            }
+    if (closedir(dir) == -1) {
+        fprintf(stderr, "Warning: failed to close directory '%s': %s\n", current_dir, strerror(errno));
+    }
 
-            if (append_unique_string(matched_files, line) != 0) {
-                fclose(fp);
-                return -1;
-            }
+    qsort(entries.items, entries.count, sizeof(char *), cmp_string_ptrs);
 
-            if (collect_parent_dirs(root_dir, line, matched_dirs) != 0) {
-                fclose(fp);
-                return -1;
-            }
+    for (size_t i = 0; i < entries.count; ++i) {
+        char full_path[PATH_MAX];
+        int written = snprintf(full_path, sizeof(full_path), "%s/%s", current_dir, entries.items[i]);
+        if (written < 0 || (size_t)written >= sizeof(full_path)) {
+            fprintf(stderr, "Warning: path too long while printing tree, skipping '%s/%s'\n",
+                    current_dir, entries.items[i]);
+            continue;
         }
 
-        fclose(fp);
-        unlink(tmp_path);
+        struct stat st;
+        if (lstat(full_path, &st) == -1) {
+            fprintf(stderr, "Warning: stat failed for '%s' while printing tree: %s\n",
+                    full_path, strerror(errno));
+            continue;
+        }
+
+        if (S_ISDIR(st.st_mode)) {
+            if (contains_string(matched_dirs, full_path)) {
+                const char *name = path_basename_ptr(full_path);
+                printf("%*s|- %s/\n", depth * 2, "", name);
+                print_matched_tree_recursive(full_path, root_dir, matched_dirs, matched_files, depth + 1);
+            }
+        } else {
+            if (contains_string(matched_files, full_path)) {
+                const char *name = path_basename_ptr(full_path);
+                printf("%*s|- %s\n", depth * 2, "", name);
+            }
+        }
     }
 
+    free_string_list(&entries);
+    (void)root_dir;
     return 0;
-}
-
-static void print_consolidated_tree_and_summary(const char *root_dir,
-                                                const StringList *matched_dirs,
-                                                const StringList *matched_files,
-                                                int worker_count) {
-    printf("\n===== Consolidated Tree =====\n");
-    printf("%s/\n", root_dir);
-
-    for (size_t i = 0; i < matched_dirs->count; ++i) {
-        int depth = path_depth_from_root(root_dir, matched_dirs->items[i]);
-        const char *name = path_basename_ptr(matched_dirs->items[i]);
-        printf("%*s|- %s/\n", depth * 2, "", name);
-    }
-
-    for (size_t i = 0; i < matched_files->count; ++i) {
-        int depth = path_depth_from_root(root_dir, matched_files->items[i]);
-        const char *name = path_basename_ptr(matched_files->items[i]);
-        printf("%*s|- %s\n", depth * 2, "", name);
-    }
-
-    printf("\n===== Summary =====\n");
-    printf("Workers: %d\n", worker_count);
-    printf("Matched directories: %zu\n", matched_dirs->count);
-    printf("Matched files: %zu\n", matched_files->count);
 }
 
 int manage_processes(SearchCriteria *criteria) {
@@ -328,110 +197,252 @@ int manage_processes(SearchCriteria *criteria) {
         return -1;
     }
 
-    char **subdirs = NULL;
-    size_t subdir_count = 0U;
-
-    if (read_immediate_subdirs(criteria->root_dir, &subdirs, &subdir_count) != 0) {
+    StringList subdirs = {0};
+    DIR *dir = opendir(criteria->root_dir);
+    if (dir == NULL) {
+        fprintf(stderr, "Error: cannot open root directory '%s': %s\n", criteria->root_dir, strerror(errno));
         return -1;
     }
 
-    if (subdir_count == 0U) {
+    struct dirent *entry;
+    struct stat st;
+    char full_path[PATH_MAX];
+
+    while ((entry = readdir(dir)) != NULL) {
+        if (strcmp(entry->d_name, ".") == 0 || strcmp(entry->d_name, "..") == 0) {
+            continue;
+        }
+
+        int written = snprintf(full_path, sizeof(full_path), "%s/%s", criteria->root_dir, entry->d_name);
+        if (written < 0 || (size_t)written >= sizeof(full_path)) {
+            fprintf(stderr, "Warning: path too long, skipping '%s/%s'\n", criteria->root_dir, entry->d_name);
+            continue;
+        }
+
+        if (stat(full_path, &st) == -1) {
+            fprintf(stderr, "Warning: stat failed for '%s': %s\n", full_path, strerror(errno));
+            continue;
+        }
+
+        if (S_ISDIR(st.st_mode)) {
+            if (push_string(&subdirs, full_path, 0) != 0) {
+                fprintf(stderr, "Error: memory allocation failed while reading subdirectories.\n");
+                closedir(dir);
+                free_string_list(&subdirs);
+                return -1;
+            }
+        }
+    }
+
+    if (closedir(dir) == -1) {
+        fprintf(stderr, "Warning: failed to close directory '%s': %s\n", criteria->root_dir, strerror(errno));
+    }
+
+    if (subdirs.count == 0) {
         printf("Notice: Root directory has no immediate subdirectories.\n");
-        free_subdirs(subdirs, subdir_count);
+        free_string_list(&subdirs);
         return 0;
     }
 
     int active_workers = criteria->num_workers;
-    if ((size_t)active_workers > subdir_count) {
+    if ((size_t)active_workers > subdirs.count) {
         printf("Notice: Worker count (%d) is greater than subdirectory count (%zu). Using %zu worker(s).\n",
-               criteria->num_workers, subdir_count, subdir_count);
-        active_workers = (int)subdir_count;
+               criteria->num_workers, subdirs.count, subdirs.count);
+        active_workers = (int)subdirs.count;
     }
 
     pid_t *child_pids = calloc((size_t)active_workers, sizeof(pid_t));
     if (child_pids == NULL) {
         fprintf(stderr, "Error: memory allocation failed for PID list.\n");
-        free_subdirs(subdirs, subdir_count);
+        free_string_list(&subdirs);
         return -1;
     }
+
+    char tmp_log_path[PATH_MAX];
+    snprintf(tmp_log_path, sizeof(tmp_log_path), "/tmp/procSearch_tmp_log_%d.txt", (int)getpid());
+
+    FILE *tmp_init = fopen(tmp_log_path, "w");
+    if (tmp_init == NULL) {
+        fprintf(stderr, "Error: cannot create temp log '%s': %s\n", tmp_log_path, strerror(errno));
+        free(child_pids);
+        free_string_list(&subdirs);
+        return -1;
+    }
+    fclose(tmp_init);
 
     for (int worker_idx = 0; worker_idx < active_workers; ++worker_idx) {
         pid_t pid = fork();
 
         if (pid < 0) {
             fprintf(stderr, "Error: fork failed for worker %d: %s\n", worker_idx, strerror(errno));
+            terminate_children(child_pids, worker_idx);
+
             for (int k = 0; k < worker_idx; ++k) {
                 if (child_pids[k] > 0) {
-                    kill(child_pids[k], SIGTERM);
+                    while (waitpid(child_pids[k], NULL, 0) == -1 && errno == EINTR) {
+                        /* Retry interrupted waits. */
+                    }
                 }
             }
+
+            unlink(tmp_log_path);
             free(child_pids);
-            free_subdirs(subdirs, subdir_count);
+            free_string_list(&subdirs);
             return -1;
         }
 
         if (pid == 0) {
             int match_count = 0;
-            char tmp_path[PATH_MAX];
-            make_worker_tmp_path(getpid(), tmp_path, sizeof(tmp_path));
-
-            FILE *tmp_output = fopen(tmp_path, "w");
+            FILE *tmp_output = fopen(tmp_log_path, "a");
             if (tmp_output == NULL) {
-                fprintf(stderr, "Error: worker %d failed to open temp file '%s': %s\n",
-                        (int)getpid(), tmp_path, strerror(errno));
+                fprintf(stderr, "Error: worker %d failed to open temp log '%s': %s\n",
+                        (int)getpid(), tmp_log_path, strerror(errno));
                 free(child_pids);
-                free_subdirs(subdirs, subdir_count);
+                free_string_list(&subdirs);
                 _exit(1);
             }
 
-            for (size_t j = (size_t)worker_idx; j < subdir_count; j += (size_t)active_workers) {
-                match_count += search_recursive(subdirs[j], criteria, tmp_output);
+            setvbuf(tmp_output, NULL, _IOLBF, 0);
+
+            for (size_t j = (size_t)worker_idx; j < subdirs.count; j += (size_t)active_workers) {
+                match_count += search_recursive(subdirs.items[j], criteria, tmp_output);
             }
 
             fclose(tmp_output);
 
             free(child_pids);
-            free_subdirs(subdirs, subdir_count);
+            free_string_list(&subdirs);
             _exit(match_count % 256);
         }
 
         child_pids[worker_idx] = pid;
     }
 
-    for (int i = 0; i < active_workers; ++i) {
-        int status = 0;
-        pid_t waited = waitpid(child_pids[i], &status, 0);
-        if (waited == -1) {
-            fprintf(stderr, "Warning: waitpid failed for PID %d: %s\n", child_pids[i], strerror(errno));
-            continue;
+    int remaining = active_workers;
+    int termination_sent = 0;
+
+    while (remaining > 0) {
+        if ((sigterm_received || !running) && !termination_sent) {
+            terminate_children(child_pids, active_workers);
+            termination_sent = 1;
         }
+
+        int status = 0;
+        pid_t waited = waitpid(-1, &status, 0);
+        if (waited == -1) {
+            if (errno == EINTR) {
+                continue;
+            }
+
+            fprintf(stderr, "Warning: waitpid failed while collecting workers: %s\n", strerror(errno));
+            break;
+        }
+
+        for (int i = 0; i < active_workers; ++i) {
+            if (child_pids[i] == waited) {
+                child_pids[i] = 0;
+                break;
+            }
+        }
+
+        remaining--;
 
         if (WIFEXITED(status)) {
             (void)WEXITSTATUS(status);
         }
     }
 
+    for (int i = 0; i < active_workers; ++i) {
+        if (child_pids[i] > 0) {
+            while (waitpid(child_pids[i], NULL, 0) == -1 && errno == EINTR) {
+                /* Retry interrupted waits. */
+            }
+            child_pids[i] = 0;
+        }
+    }
+
     StringList matched_files = {0};
     StringList matched_dirs = {0};
 
-    if (collect_worker_results(child_pids, active_workers, criteria->root_dir, &matched_files, &matched_dirs) != 0) {
-        fprintf(stderr, "Error: failed while consolidating worker outputs.\n");
-        free(child_pids);
-        free_subdirs(subdirs, subdir_count);
-        free_string_list(&matched_files);
-        free_string_list(&matched_dirs);
-        return -1;
+    FILE *fp = fopen(tmp_log_path, "r");
+    if (fp != NULL) {
+        char line[PATH_MAX];
+        while (fgets(line, sizeof(line), fp) != NULL) {
+            size_t len = strlen(line);
+            while (len > 0 && (line[len - 1] == '\n' || line[len - 1] == '\r')) {
+                line[len - 1] = '\0';
+                len--;
+            }
+
+            if (line[0] == '\0') {
+                continue;
+            }
+
+            if (push_string(&matched_files, line, 1) != 0) {
+                fclose(fp);
+                unlink(tmp_log_path);
+                fprintf(stderr, "Error: memory allocation failed while collecting worker output.\n");
+                free(child_pids);
+                free_string_list(&subdirs);
+                free_string_list(&matched_files);
+                free_string_list(&matched_dirs);
+                return -1;
+            }
+
+            char work[PATH_MAX];
+            if (strlen(line) < sizeof(work)) {
+                strcpy(work, line);
+
+                char *last_slash = strrchr(work, '/');
+                if (last_slash != NULL) {
+                    size_t root_len = strlen(criteria->root_dir);
+                    *last_slash = '\0';
+
+                    while (strlen(work) >= root_len && strncmp(work, criteria->root_dir, root_len) == 0) {
+                        if (push_string(&matched_dirs, work, 1) != 0) {
+                            fclose(fp);
+                            unlink(tmp_log_path);
+                            fprintf(stderr, "Error: memory allocation failed while collecting parent directories.\n");
+                            free(child_pids);
+                            free_string_list(&subdirs);
+                            free_string_list(&matched_files);
+                            free_string_list(&matched_dirs);
+                            return -1;
+                        }
+
+                        char *prev = strrchr(work, '/');
+                        if (prev == NULL || (size_t)(prev - work) < root_len) {
+                            break;
+                        }
+                        *prev = '\0';
+                    }
+                }
+            }
+        }
+
+        fclose(fp);
     }
 
-    qsort(matched_dirs.items, matched_dirs.count, sizeof(char *), cmp_string_ptrs);
-    qsort(matched_files.items, matched_files.count, sizeof(char *), cmp_string_ptrs);
+    unlink(tmp_log_path);
 
-    print_consolidated_tree_and_summary(criteria->root_dir, &matched_dirs, &matched_files, active_workers);
+    printf("%s/\n", criteria->root_dir);
+    print_matched_tree_recursive(criteria->root_dir,
+                                 criteria->root_dir,
+                                 &matched_dirs,
+                                 &matched_files,
+                                 1);
+
+    printf("\n===== Summary =====\n");
+    printf("Workers: %d\n", active_workers);
+    printf("Matched directories: %zu\n", matched_dirs.count);
+    printf("Matched files: %zu\n", matched_files.count);
+
+    int total_matches = (int)matched_files.count;
 
     free(child_pids);
-    free_subdirs(subdirs, subdir_count);
+    free_string_list(&subdirs);
     free_string_list(&matched_files);
     free_string_list(&matched_dirs);
 
-    return (int)matched_files.count;
+    return total_matches;
 }

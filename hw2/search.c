@@ -13,12 +13,44 @@
 volatile sig_atomic_t running = 1;
 volatile sig_atomic_t sigterm_received = 0;
 
+static void get_name_without_extension(const char *filename, char *out, size_t out_size)
+{
+    const char *last_dot;
+    size_t len;
+
+    if (out_size == 0) {
+        return;
+    }
+
+    if (filename == NULL) {
+        out[0] = '\0';
+        return;
+    }
+
+    last_dot = strrchr(filename, '.');
+
+    // Treat files like ".bashrc" as having no extension.
+    if (last_dot == NULL || last_dot == filename) {
+        snprintf(out, out_size, "%s", filename);
+        return;
+    }
+
+    len = (size_t)(last_dot - filename);
+    if (len >= out_size) {
+        len = out_size - 1;
+    }
+
+    memcpy(out, filename, len);
+    out[len] = '\0';
+}
+
 int search_recursive(const char *path, const SearchCriteria *criteria, FILE *worker_output)
 {
     DIR *dir;
     struct dirent *entry;
     struct stat file_stat;
     char full_path[2048];
+    char name_without_ext[1024];
     int match_count = 0;
 
     if ((dir = opendir(path)) == NULL) {
@@ -45,10 +77,16 @@ int search_recursive(const char *path, const SearchCriteria *criteria, FILE *wor
 
         int is_dir = S_ISDIR(file_stat.st_mode);
         int matches_criteria = 1;
+        const char *name_for_match = entry->d_name;
+
+        if (!is_dir) {
+            get_name_without_extension(entry->d_name, name_without_ext, sizeof(name_without_ext));
+            name_for_match = name_without_ext;
+        }
 
         // -f (mandatory in HW2)
         if (criteria->pattern != NULL) {
-            if (!match_regex(criteria->pattern, entry->d_name)) {
+            if (!match_regex(criteria->pattern, name_for_match)) {
                 matches_criteria = 0;
             }
         }

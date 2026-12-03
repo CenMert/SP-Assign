@@ -1,4 +1,4 @@
-// I checked if the function runs properly
+// I cheked if the function runs properly
 // testing in this way is much efficient than finding 
 // files in a directory
 

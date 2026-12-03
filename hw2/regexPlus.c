@@ -4,9 +4,9 @@
 
 static int match_here(const char *pattern, const char *filename) {
 
-    // check if it ends
+    // Pattern fully consumed => success (substring semantics).
     if (*pattern == '\0') {
-        return *filename == '\0';
+        return 1;
     }
 
     // invalid start with +
@@ -58,5 +58,17 @@ int match_regex(const char *pattern, const char *filename) {
     if (!pattern || !filename) {
         return 0;
     }
-    return match_here(pattern, filename);
+
+    // Try matching from every start position in filename.
+    // This makes patterns behave as "contains" instead of strict full-name match.
+    for (const char *start = filename;; ++start) {
+        if (match_here(pattern, start)) {
+            return 1;
+        }
+        if (*start == '\0') {
+            break;
+        }
+    }
+
+    return 0;
 }

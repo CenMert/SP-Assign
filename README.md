@@ -1,41 +1,30 @@
 # SP-Assign
 
-System Programming Assignments
+System Programming (CSE344, GTU) homework assignments and final project, all written in C for Linux.
 
-## Repository Structure
+| Folder | Topic |
+|--------|-------|
+| `hw1/` | File search utility |
+| `hw2/` | Multi-process file search with a custom regex engine (`regexPlus`) |
+| `hw3/` | Elevator simulation with shared memory and a coordinator process |
+| `hw4/` | Multi-process pipeline (reader, parser, dispatcher, analyzer, aggregator, watchdog) with shared-memory IPC |
+| `hw5/` | Multithreaded courier/order system with a priority queue and SIGINT handling |
+| `hw6/` | Networked "Hogwarts" server with wizard and professor clients |
+| `final_project/` | Stock trading system: server (`ServerTrd`), `ticker`, `trader`, `analyst` |
 
-Each assignment lives in its own dedicated folder:
+Each folder has its own `Makefile` and, where available, a PDF report (`report.pdf`).
 
-```
-SP-Assign/
-├── hw1/    # Assignment 1
-├── hw2/    # Assignment 2
-└── ...
-```
-
-## Branch Strategy
-
-Assignments are managed via branches:
-
-| Branch | Description |
-|--------|-------------|
-| `main` | Stable, finalized assignments |
-| `hwN`  | Work-in-progress branch for assignment N |
-
-Create a new branch for each assignment:
+## Building
 
 ```bash
-git checkout -b hw3
-mkdir hw3
-# ... add your files ...
-git add hw3/
-git commit -m "hw3: initial commit"
-git push origin hw3
+cd hwN          # or final_project
+make
+make clean
 ```
 
-## Building (C Assignments)
+Requires `gcc` and `make` on Linux (POSIX threads, shared memory and sockets are used).
 
-```bash
-cd hwN
-gcc *.c -o main
-```
+## Notes
+
+Compiled binaries, archives and editable report sources are not tracked (see `.gitignore`).
+Published for reference; if you are a student, please write your own solutions.

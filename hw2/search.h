@@ -29,7 +29,7 @@ typedef struct {
 // and it will call the recursive function in search.c,
 // and it will print "No file found" if no file is found after the search is done.
 
-// mainly it does the lots of things except the regex mech.
+// mainly it does the lots of things exept the regex mech.
 void start_search(const SearchCriteria *criteria);
 
 // Recursively searches from path and writes matched file paths to worker_output.

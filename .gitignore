@@ -1,11 +1,15 @@
-# Compiled object files
+# Build artifacts
 *.o
-
-# Generic binary outputs
 *.out
 a.out
+*.bin
 
-# Assignment compiled executables
-hw1/main
-hw2/main
-hw2/regexTestTextFile
+# Local/editor files
+.vscode/
+.~lock*
+*.log
+
+# Archives and editable report sources
+*.zip
+*.odt
+*.docx
